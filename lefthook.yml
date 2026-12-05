@@ -6,12 +6,12 @@ pre-commit:
   commands:
     oxlint:
       glob: "*.{js,ts,jsx,tsx,mjs,mts,cjs,cts}"
-      run: pnpm --silent oxlint --type-aware {staged_files}
+      run: node --run lint:oxlint -- --no-error-on-unmatched-pattern {staged_files}
       stage_fixed: true
     oxfmt:
       glob: "*.{js,ts,jsx,tsx,mjs,mts,cjs,cts,json,yml,yaml,md}"
-      run: pnpm --silent oxfmt --no-error-on-unmatched-pattern {staged_files}
+      run: node --run format -- --no-error-on-unmatched-pattern {staged_files}
       stage_fixed: true
     typescript-build:
       glob: "*.{js,ts,jsx,tsx,mjs,mts,cjs,cts}"
-      run: pnpm --silent build
+      run: node --run build

@@ -1,4 +1,3 @@
 allowBuilds:
   lefthook: true
-minimumReleaseAgeExclude:
-  - "@types/node@26.6.6"
+minimumReleaseAge: 1440 # 1 day
