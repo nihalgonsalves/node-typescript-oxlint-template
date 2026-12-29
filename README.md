@@ -15,16 +15,17 @@ TypeScript template repository with:
 
 Dependabot keeps the dependencies up to date.
 
-- **Build tool**: yarn (can be replaced with npm: `rm yarn.lock && npm install`)
-- **Target Node version**: 24.x ([es2024](https://github.com/microsoft/TypeScript/wiki/Node-Target-Mapping))
+- **Package manager**: pnpm
+- **Target Node version**: 26.x
 - **Structure**: `src/` for TypeScript source files
 - Also includes a default `.editorconfig` with 2-space indents
 
 Scripts:
 
 - `pnpm dev` run from source, auto-restarting
-- `pnpm lint` run oxlint
-- `pnpm lint --fix` run oxlint with auto-fix
+- `pnpm lint` run oxlint and knip
+- `pnpm lint:oxlint --fix` run oxlint with auto-fix
+- `pnpm format` format with oxfmt
 - `pnpm build` typecheck
 - `pnpm test` currently does nothing
 

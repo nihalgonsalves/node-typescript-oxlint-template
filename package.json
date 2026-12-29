@@ -1,12 +1,13 @@
 {
   "name": "node-typescript-oxlint-template",
   "version": "0.0.1",
+  "private": true,
   "description": "",
   "license": "",
   "author": "",
   "type": "module",
   "scripts": {
-    "dev": "node src/index.ts",
+    "dev": "node --watch src/index.ts",
     "build": "tsc --noEmit",
     "test": "exit 0",
     "lint": "pnpm run \"/^lint:.*$/\"",
